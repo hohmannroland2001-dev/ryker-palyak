@@ -20,12 +20,12 @@
   }
  ],
  "jatek": {
-  "ver": 4,
-  "name": "1.2.1",
+  "ver": 5,
+  "name": "1.3",
   "keret": 1,
-  "zip": "jatek/jatek-4.zip",
-  "sig": "jatek/jatek-4.sig",
-  "size": 1316184,
-  "note": "Új kinézet a boltban: Északi kék kabát."
+  "zip": "jatek/jatek-5.zip",
+  "sig": "jatek/jatek-5.sig",
+  "size": 1347662,
+  "note": "Új pálya: Üldözés a város fölött, Asgard lezárása. Járőrhajó a végén!"
  }
 }
