@@ -20,12 +20,12 @@
   }
  ],
  "jatek": {
-  "ver": 7,
-  "name": "1.5",
+  "ver": 8,
+  "name": "1.5.1",
   "keret": 1,
-  "zip": "jatek/jatek-7.zip",
-  "sig": "jatek/jatek-7.sig",
-  "size": 1587696,
-  "note": "Játszható prológus az emléktárban, és történet minden pálya elején és végén."
+  "zip": "jatek/jatek-8.zip",
+  "sig": "jatek/jatek-8.sig",
+  "size": 2337056,
+  "note": "Makenna, Lili és az emléktár új csarnoka a prológusban."
  }
 }
