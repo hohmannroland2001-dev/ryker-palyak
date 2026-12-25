@@ -1,0 +1,19 @@
+{
+ "app": {
+  "ver": 1,
+  "name": "1.0"
+ },
+ "levels": [
+  {
+   "id": "asgard-2",
+   "ver": 1,
+   "world": "asgard",
+   "n": 2,
+   "title": "A hajókikötő",
+   "minApp": 2,
+   "file": "csomagok/asgard-2-v1.json",
+   "size": 40179,
+   "note": ""
+  }
+ ]
+}
