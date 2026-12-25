@@ -20,12 +20,12 @@
   }
  ],
  "jatek": {
-  "ver": 5,
-  "name": "1.3",
+  "ver": 6,
+  "name": "1.4",
   "keret": 1,
-  "zip": "jatek/jatek-5.zip",
-  "sig": "jatek/jatek-5.sig",
-  "size": 1347662,
-  "note": "Új pálya: Üldözés a város fölött, Asgard lezárása. Járőrhajó a végén!"
+  "zip": "jatek/jatek-6.zip",
+  "sig": "jatek/jatek-6.sig",
+  "size": 1349033,
+  "note": "Négy nehézségi fokozat: Könnyű, Normál, Nehéz, Legendás. Minden új fokozaton új érmék."
  }
 }
