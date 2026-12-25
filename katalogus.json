@@ -1,19 +1,31 @@
 {
  "app": {
-  "ver": 1,
-  "name": "1.0"
+  "ver": 3,
+  "name": "1.2",
+  "keret": 1,
+  "url": "https://github.com/hohmannroland2001-dev/ryker-palyak/raw/main/app/ryker.apk",
+  "note": "Bolt, érmék, és innentől minden az appból frissül. A letöltött fájlt telepítsd a mostanira."
  },
  "levels": [
   {
    "id": "asgard-2",
-   "ver": 1,
+   "ver": 2,
    "world": "asgard",
    "n": 2,
    "title": "A hajókikötő",
    "minApp": 2,
-   "file": "csomagok/asgard-2-v1.json",
-   "size": 40179,
+   "file": "csomagok/asgard-2-v2.json",
+   "size": 40465,
    "note": ""
   }
- ]
+ ],
+ "jatek": {
+  "ver": 4,
+  "name": "1.2.1",
+  "keret": 1,
+  "zip": "jatek/jatek-4.zip",
+  "sig": "jatek/jatek-4.sig",
+  "size": 1316184,
+  "note": "Új kinézet a boltban: Északi kék kabát."
+ }
 }
